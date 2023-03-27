@@ -1,4 +1,3 @@
 What is Operating System?
-Ans: 
-![image](https://user-images.githubusercontent.com/29406363/228017293-9be91b75-57b1-456c-806f-b7570c59bb92.png)
+Ans: An operating system or OS is a software program that enables the computer hardware to communicate and operate with the computer software. Without a computer operating system, a computer and software programs would be useless. 
 
